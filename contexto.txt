@@ -1,0 +1,12 @@
+Genera un proyecto web Vanilla que tenga
+una estructura similar a una tienda en línea,
+con un header con íconos de inicio de sesión,
+carrito de compras y menú de navegación.
+En el cuerpo carga al menos 10 productos visibles
+con imagen, nombre, precio y descripción.
+Y que eventualmente al hacer scroll aparezcan más
+con una animación de entrada de fade-in.
+En el cuerpo deben aparecer los productos incluso
+si aún no se han cargado (simularemos un lazyload, y
+debe aparecer un Skeleton loader de cada productos 
+mientras esperamos la "respuesta" de los productos).

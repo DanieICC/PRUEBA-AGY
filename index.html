@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upgrade Pong — Arcade &amp; Mejoras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand" aria-label="Upgrade Pong Inicio">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Upgrade Pong</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link is-active">Mesa</a></li>
+          <li><a href="#catalogo" class="nav-link">Mejoras</a></li>
+          <li><a href="#reglas" class="nav-link">Cómo jugar</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="money-badge" id="playerMoney" title="Saldo ganado en Pong">$0</span>
+        <button class="pong-toggle-btn" id="pongToggleBtn" type="button">Jugar Pong</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="intro-band" id="reglas">
+      <h1>Juega Pong sobre la tienda y desbloquea mejoras permanentes.</h1>
+      <p>Controla tu paleta con el mouse o las teclas ↑/↓ (W/S). La bola rebota en las tarjetas y cada punto anotado suma $10 para potenciar tu partida.</p>
+    </section>
+
+    <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+      <div class="catalog-bar">
+        <h2 id="catalog-title">Mejoras</h2>
+        <span class="catalog-status" id="productCounter">Cargando mejoras...</span>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+      <div id="scrollSentinel" class="scroll-sentinel" aria-hidden="true"></div>
+      <p id="endMessage" class="end-message hidden">Has llegado al final del catálogo.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="footer-arcade-bar">
+      <span><strong>Upgrade Pong</strong> &copy; 2026</span>
+      <div class="footer-controls">
+        <span class="footer-chip">Controles: Mouse / ↑ ↓ / W S</span>
+        <span class="footer-chip">+$10 por punto</span>
+        <span class="footer-chip">Obstáculos activos</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
